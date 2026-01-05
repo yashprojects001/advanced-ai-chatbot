@@ -1,0 +1,5 @@
+.env
+venv/
+memory_db/
+__pycache__/
+*.pyc
