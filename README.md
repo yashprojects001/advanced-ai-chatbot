@@ -59,27 +59,6 @@ Later:
 User: What do I study?
 → Retrieved from long-term memory
 
-⚙️ Installation & Setup
-1️⃣ Clone the repository
-git clone https://github.com/YOUR_USERNAME/advanced-ai-chatbot.git
-cd advanced-ai-chatbot
-
-2️⃣ Create virtual environment (optional but recommended)
-python -m venv venv
-venv\Scripts\activate   # Windows
-
-3️⃣ Install dependencies
-pip install -r requirements.txt
-
-4️⃣ Create .env file
-API_KEY=your_api_key_here
-
-
-⚠️ Do NOT upload .env to GitHub
-
-▶️ Running the Application
-uvicorn app.main:app --reload
-
 
 Open browser:
 
@@ -126,3 +105,4 @@ Clean Git history and safe public repo
 Yash Pathrikar
 AI & Data Science Student
 Built as a hands-on deep learning & systems project
+
